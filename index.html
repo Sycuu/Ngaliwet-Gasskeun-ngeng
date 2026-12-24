@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ngaliwet Bersama Barudak Nugas</title>
+<meta name="claude:search" content="Halaman pengingat acara ngaliwet sambil nugas. Ada hitung mundur, animasi karakter lucu, serta daftar alat dan bahan yang bisa dicentang. Bertema daun pisang.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--daun:#c2336b;--urat:#ffc2da;--nasi:#fff;--teks:#2b2320;--pink:#c9507a;--kunyit:#ffc94a}
+*{box-sizing:border-box;margin:0}
+:root{padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--teks);line-height:1.5;background:#ffd6e7 radial-gradient(#fff 5px,transparent 6px) 0 0/44px 44px;min-height:100vh}
+main{max-width:860px;margin:auto;padding:20px 14px 40px;display:grid;gap:22px}
+h1,h2,.f{font-family:Fredoka,system-ui,sans-serif;line-height:1.15}
+header{text-align:center;color:var(--daun)}
+h1{font-size:clamp(2rem,8vw,3.4rem);margin-bottom:6px;text-shadow:0 4px 0 #fff}
+h2{font-size:1.5rem;margin-bottom:12px}
+section{background:var(--nasi);border:3px solid var(--urat);box-shadow:0 7px 0 #f49ac0;border-radius:32px;padding:18px}
+img,video{display:block;width:100%;border-radius:18px;background:#fff}
+.ingat{background:var(--kunyit);text-align:center}
+#hitung{font-size:clamp(1.6rem,7vw,2.6rem);font-variant-numeric:tabular-nums}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+figure{text-align:center;font-weight:800}
+figure img{aspect-ratio:1;object-fit:contain}
+figcaption{margin-top:6px}
+button{font:800 .95rem Nunito,sans-serif;border:2px solid var(--teks);background:#fff;color:var(--teks);border-radius:99px;padding:7px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--pink);color:#fff}
+button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+ul{list-style:none;padding:0}
+li label{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:2px dashed #ffc2da;cursor:pointer}
+input{width:22px;height:22px;flex:none;accent-color:var(--daun)}
+li span{flex:1}
+li b{background:#fbe0ea;border-radius:99px;padding:2px 12px;font-size:.85rem}
+li b.kosong{background:#f1ecee;font-weight:500}
+input:checked+span{text-decoration:line-through;opacity:.5}
+h3{font-family:Fredoka,sans-serif;margin-top:18px}
+progress{width:100%;accent-color:var(--daun);height:14px}
+[hidden]{display:none!important}
+.halaman{display:grid;gap:22px}
+#awal{text-align:center;min-height:85vh;align-content:center}
+.gas{font:700 1.6rem Fredoka,sans-serif;justify-self:center;background:var(--daun);color:#fff;border:4px solid #fff;box-shadow:0 7px 0 #8c1f4a;padding:14px 34px;animation:goyang 1.4s ease-in-out infinite}
+.gas:active{transform:translateY(5px);box-shadow:0 2px 0 #8c1f4a}
+@keyframes goyang{50%{transform:scale(1.07) rotate(-2deg)}}
+.hati{position:fixed;bottom:-40px;pointer-events:none;animation:naik 7s linear infinite}
+@keyframes naik{to{transform:translateY(-115vh) rotate(40deg)}}
+@media(prefers-reduced-motion:reduce){.gas{animation:none}.hati{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="halaman" id="awal">
+<header>
+  <h1>Ngaliwet Bersama Barudak Nugas</h1>
+  <p class="f">Ngiliwett Harii inihh 🍚✨</p>
+</header>
+<section><img src="bareng.jpg" alt="Empat karakter barudak berdiri berjajar"></section>
+<button class="gas" id="gas">Hayuu gaskeunn!! 🚀</button>
+</div>
+
+<div class="halaman" id="acara" hidden>
+<button id="balik" style="justify-self:start">⬅ Balik ke awal</button>
+
+<section class="ingat">
+  <h2>⏰ Kamis, 24 Desember 2026<br>Jam 09.00 WIB sampai selesai</h2>
+  <p class="f" id="hitung" role="timer">Siap-siap ya!</p>
+  <p>Jangan ngaret, barang bawaan jangan ketinggalan 😋</p>
+</section>
+
+<section>
+  <h2>Lagi sibuk apa nih?</h2>
+  <div class="duo">
+    <figure><video src="masak.mp4" autoplay muted loop playsinline></video><figcaption>Chef lagi masak 🍳</figcaption></figure>
+    <figure><video src="lompat.mp4" autoplay muted loop playsinline></video><figcaption>Girang mau makan 🥳</figcaption></figure>
+    <figure><img src="makan.jpg" alt="Karakter sedang lahap makan"><figcaption>Nyam, lahap pisan 😆</figcaption></figure>
+    <figure><img src="pusing.jpg" alt="Karakter pusing di depan laptop"><figcaption>Tugasna lieur 😵‍💫</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>Bahan sudah siap sedia 🌿</h2>
+  <img src="bahan.jpg" alt="Kantong belanjaan, daun-daunan, dan sereh di atas meja">
+</section>
+
+<section>
+  <h2>Pengingat barang bawaan 🎒</h2>
+  <div class="filter" id="filter"></div>
+  <p id="info"></p>
+  <progress id="bar" value="0" aria-label="Barang siap"></progress>
+  <h3>Alat</h3><ul id="alat"></ul>
+  <h3>Bahan</h3><ul id="bahan"></ul>
+</section>
+</div>
+</main>
+<script>
+const data={
+ alat:[["Kompor + gas","Acad"],["Sendok","Alist"],["Pisau","Calca"],["Coet & mutu","Calca"],["Katel","Sumela"],["Susuk","Sumela"],["Mejikom","Alist"],["Baskom","Calca"]],
+ bahan:[["Beras","Calca"],["Salam + sereh","Acad"],["Cabe cengek/domba + bawang + tomat","Acad"],["Royco","Sumela"],["Minyak","Sumela"],["Tahu","Acad"],["Tempe","Acad"],["Garam","Acad"]]
+};
+let cek={};try{cek=JSON.parse(localStorage.getItem('liwet'))||{}}catch(e){}
+for(const [jenis,list] of Object.entries(data))
+  document.getElementById(jenis).innerHTML=list.map(([n,p])=>`<li data-p="${p||'Belum ada'}"><label><input type="checkbox" data-k="${n}" ${cek[n]?'checked':''}><span>${n}</span><b class="${p?'':'kosong'}">${p||'Belum ada PJ'}</b></label></li>`).join('');
+
+const items=[...document.querySelectorAll('li')];
+function hitungBarang(){
+  const tampil=items.filter(li=>!li.hidden),siap=tampil.filter(li=>li.querySelector('input').checked).length;
+  info.textContent=siap===tampil.length?'Mantap, semua siap! 🎉':`${siap} dari ${tampil.length} sudah siap`;
+  bar.max=tampil.length;bar.value=siap;
+}
+['Semua','Acad','Alist','Calca','Sumela'].forEach((nama,i)=>{
+  const b=document.createElement('button');b.textContent=nama;b.setAttribute('aria-pressed',i===0);
+  b.onclick=()=>{
+    for(const x of filter.children)x.setAttribute('aria-pressed',x===b);
+    items.forEach(li=>li.hidden=i>0&&li.dataset.p!==nama);
+    for(const h of document.querySelectorAll('h3'))h.hidden=![...h.nextElementSibling.children].some(li=>!li.hidden);
+    hitungBarang();
+  };
+  filter.append(b);
+});
+document.addEventListener('change',e=>{
+  cek[e.target.dataset.k]=e.target.checked;
+  try{localStorage.setItem('liwet',JSON.stringify(cek))}catch(x){}
+  hitungBarang();
+});
+hitungBarang();
+
+const videos=[...document.querySelectorAll('video')];
+// suara menyala otomatis saat tombol gaskeun (atau layar pertama kali) disentuh
+addEventListener('click',e=>{
+  if(e.target===balik||(e.target!==gas&&location.hash!=='#acara'))return;
+  videos.forEach(v=>{v.muted=false;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})})});
+});
+
+const mulai=new Date('2026-12-24T09:00:00+07:00'),akhirHari=new Date('2026-12-25T00:00:00+07:00');
+function jam(){
+  const s=Math.floor((mulai-Date.now())/1000);
+  hitung.textContent=s>0?`${Math.floor(s/3600)} jam ${Math.floor(s/60)%60} mnt ${s%60} dtk lagi`
+    :Date.now()<akhirHari?'Waktunya ngaliwet! 🔥':'Ngaliwetnya sudah lewat, sampai jumpa lagi 👋';
+}
+jam();setInterval(jam,1000);
+
+function halaman(){
+  const acara=location.hash==='#acara';
+  awal.hidden=acara;document.getElementById('acara').hidden=!acara;
+  videos.forEach(v=>acara?v.play().catch(()=>{}):v.pause());
+  scrollTo(0,0);
+}
+gas.onclick=()=>location.hash='acara';
+balik.onclick=()=>location.hash='awal';
+addEventListener('hashchange',halaman);halaman();
+
+['💖','🌸','🍚','✨','💕','🎀','🍗','🌸'].forEach((e,i)=>{
+  const h=document.createElement('i');h.className='hati';h.textContent=e;h.setAttribute('aria-hidden','true');
+  h.style.cssText=`left:${i*12+4}%;animation-delay:${i*.9}s;font-size:${18+i%3*6}px;font-style:normal`;
+  document.body.append(h);
+});
+</script>
+</body>
+</html>
